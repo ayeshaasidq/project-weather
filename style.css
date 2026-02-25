@@ -1,0 +1,53 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #e3f2fd, #fce4ec);
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.weather-container {
+    background: white;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    width: 100%;
+    max-width: 400px;
+    text-align: center;
+}
+
+h1 {
+    color: #1a237e;
+}
+
+.search-box {
+    display: flex;
+    margin: 20px 0;
+}
+
+#city-input {
+    flex: 1;
+    padding: 10px;
+    border-radius: 6px 0 0 6px;
+    border: 1px solid #ccc;
+    font-size: 16px;
+}
+
+#search-btn {
+    padding: 10px 15px;
+    background: #1a237e;
+    color: white;
+    border: none;
+    border-radius: 0 6px 6px 0;
+    cursor: pointer;
+}
+
+#search-btn:hover {
+    background: #303f9f;
+}
+
+.weather-info {
+    margin-top: 20px;
+    font-size: 18px;
+}
